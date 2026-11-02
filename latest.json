@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-10-20",
-  "week_end": "2026-10-26",
-  "generated_at": "2026-10-26T14:01:44+00:00",
+  "week_start": "2026-10-27",
+  "week_end": "2026-11-02",
+  "generated_at": "2026-11-02T16:55:08+00:00",
   "sources": [
     "hn",
     "github"
@@ -15,13 +15,13 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: UI micro interactions prompts for AI",
-          "url": "https://www.typeui.sh/micro-interactions"
+          "title": "Show HN: Arsaze \u2013 Cursor for video editing (Tab-complete and agent edits)",
+          "url": "https://www.arsaze.com"
         },
         {
           "source": "hn",
-          "title": "Show HN: Corgi, a helpful {agent, terminal} multiplexer",
-          "url": "https://corgi.computer/"
+          "title": "Show HN: Sketch Stadium \u2013 watch your agent play Pictionary",
+          "url": "https://sketch.wakeshift.ai/games/q5ucru"
         }
       ]
     },
@@ -33,13 +33,13 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: Narro \u2013 Read web pages and Kindle books using local AI voices",
-          "url": "https://github.com/swrdfish/narro"
+          "title": "LLM Voice",
+          "url": "https://martinfowler.com/bliki/LLM-Voice.html"
         },
         {
           "source": "hn",
-          "title": "Anyone migrate off Google Voice?",
-          "url": "https://news.ycombinator.com/item?id=50160157"
+          "title": "John Leeson (the voice of K9) has died",
+          "url": "https://www.doctorwhonews.net/2026/11/john_leeson_1943_2026.html"
         }
       ]
     },
@@ -51,49 +51,49 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "A free agentic app builder where LLMs only write what deterministic tools can't",
-          "url": "https://editor.besser-pearl.org/"
+          "title": "Sleep framework: A new way for LLMs to retain knowledge in continual learning",
+          "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/"
         },
         {
           "source": "hn",
-          "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-          "url": "https://lynchlab.net/llm-skin-cancer"
+          "title": "Malware uses LLMs to rank victims by how much they're worth",
+          "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
         }
       ]
     },
     {
-      "topic": "Rag (buzz keyword)",
+      "topic": "Code (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'rag' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'code' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: CaseCite \u2013 Free RAG caselaw research and document analysis for lawyers",
-          "url": "https://github.com/thomasunise/casecite"
+          "title": "Cisco gives engineer unlimited AI tokens to rewrite legacy code",
+          "url": "https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/"
         },
         {
           "source": "hn",
-          "title": "Bird Flu Raging on US Mink Farm Could Spark Human Pandemic. Officials Won't Act",
-          "url": "https://www.propublica.org/article/bird-flu-mink-farm-utah-human-risk"
+          "title": "Claude Code regularly sends each background agent\u2019s transcript to its model",
+          "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce"
         }
       ]
     },
     {
-      "topic": "Open Source (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'open-source' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "topic": "Agentic (buzz keyword)",
+      "trend_score": 90,
+      "why_now": "Keyword 'agentic' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: Omnara \u2013 Open-source alternative to Claude Managed Agents",
-          "url": "https://github.com/omnara-ai/omnara"
+          "title": "Why are good developers so wary of agentic development?",
+          "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html"
         },
         {
           "source": "hn",
-          "title": "Argus \u2013 a free, open-source agentic security operations platform \u2013 MIT",
-          "url": "https://thomasunise.com/argus"
+          "title": "Show HN: Specification First Agentic Development Plugin and Prove",
+          "url": "https://spec-first.dev/"
         }
       ]
     }
