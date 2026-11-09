@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-10-27",
-  "week_end": "2026-11-02",
-  "generated_at": "2026-11-02T16:55:08+00:00",
+  "week_start": "2026-11-03",
+  "week_end": "2026-11-09",
+  "generated_at": "2026-11-09T17:17:26+00:00",
   "sources": [
     "hn",
     "github"
@@ -15,31 +15,13 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: Arsaze \u2013 Cursor for video editing (Tab-complete and agent edits)",
-          "url": "https://www.arsaze.com"
+          "title": "Show HN: Stroq \u2013 a local audit of what your coding agent did and why",
+          "url": "https://github.com/AGGIB/Stroq"
         },
         {
           "source": "hn",
-          "title": "Show HN: Sketch Stadium \u2013 watch your agent play Pictionary",
-          "url": "https://sketch.wakeshift.ai/games/q5ucru"
-        }
-      ]
-    },
-    {
-      "topic": "Voice (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'voice' appears frequently across Hacker News and recently updated GitHub projects this week.",
-      "implications": [],
-      "evidence": [
-        {
-          "source": "hn",
-          "title": "LLM Voice",
-          "url": "https://martinfowler.com/bliki/LLM-Voice.html"
-        },
-        {
-          "source": "hn",
-          "title": "John Leeson (the voice of K9) has died",
-          "url": "https://www.doctorwhonews.net/2026/11/john_leeson_1943_2026.html"
+          "title": "Show HN: Tmux-restore saves tmux windows and agent sessions across reboots",
+          "url": "https://github.com/andrewboldi/tmux-restore"
         }
       ]
     },
@@ -51,49 +33,67 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Sleep framework: A new way for LLMs to retain knowledge in continual learning",
-          "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/"
+          "title": "Stop running everything through LLMs: How I fixed my research agent",
+          "url": "https://www.tinyfish.ai/blog/inside-tinyresearch"
         },
         {
           "source": "hn",
-          "title": "Malware uses LLMs to rank victims by how much they're worth",
-          "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
+          "title": "Memorilla: Latent Semantic Memory for LLMs",
+          "url": "https://arxiv.org/abs/2610.21375"
         }
       ]
     },
     {
-      "topic": "Code (buzz keyword)",
+      "topic": "Voice (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'code' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'voice' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "Cisco gives engineer unlimited AI tokens to rewrite legacy code",
-          "url": "https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/"
+          "title": "Hex: Voice Dictation for Mac, Windows, and Linux",
+          "url": "https://anoma.ly/hex/"
         },
         {
           "source": "hn",
-          "title": "Claude Code regularly sends each background agent\u2019s transcript to its model",
-          "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce"
+          "title": "Show HN: Ski Voice-First Multilingual Neutral Coding Harness",
+          "url": "https://justski.it/"
         }
       ]
     },
     {
-      "topic": "Agentic (buzz keyword)",
-      "trend_score": 90,
-      "why_now": "Keyword 'agentic' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "topic": "Ram (buzz keyword)",
+      "trend_score": 95,
+      "why_now": "Keyword 'ram' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "Why are good developers so wary of agentic development?",
-          "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html"
+          "title": "AI is dramatically accelerating AI research",
+          "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai"
         },
         {
           "source": "hn",
-          "title": "Show HN: Specification First Agentic Development Plugin and Prove",
-          "url": "https://spec-first.dev/"
+          "title": "Discord is ditching Electron and its new app uses less RAM",
+          "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app"
+        }
+      ]
+    },
+    {
+      "topic": "How (buzz keyword)",
+      "trend_score": 95,
+      "why_now": "Keyword 'how' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "implications": [],
+      "evidence": [
+        {
+          "source": "hn",
+          "title": "How I Fight AI Brain Fry",
+          "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry"
+        },
+        {
+          "source": "hn",
+          "title": "How I use AI (Oct 2026)",
+          "url": "https://ben.stolovitz.com/posts/how-use-ai-oct-2026/"
         }
       ]
     }
