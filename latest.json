@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-11-03",
-  "week_end": "2026-11-09",
-  "generated_at": "2026-11-09T17:17:26+00:00",
+  "week_start": "2026-11-10",
+  "week_end": "2026-11-16",
+  "generated_at": "2026-11-16T16:51:40+00:00",
   "sources": [
     "hn",
     "github"
@@ -15,31 +15,13 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: Stroq \u2013 a local audit of what your coding agent did and why",
-          "url": "https://github.com/AGGIB/Stroq"
+          "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+          "url": "https://github.com/GoogleChrome/modern-web-guidance"
         },
         {
           "source": "hn",
-          "title": "Show HN: Tmux-restore saves tmux windows and agent sessions across reboots",
-          "url": "https://github.com/andrewboldi/tmux-restore"
-        }
-      ]
-    },
-    {
-      "topic": "Llms (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'llms' appears frequently across Hacker News and recently updated GitHub projects this week.",
-      "implications": [],
-      "evidence": [
-        {
-          "source": "hn",
-          "title": "Stop running everything through LLMs: How I fixed my research agent",
-          "url": "https://www.tinyfish.ai/blog/inside-tinyresearch"
-        },
-        {
-          "source": "hn",
-          "title": "Memorilla: Latent Semantic Memory for LLMs",
-          "url": "https://arxiv.org/abs/2610.21375"
+          "title": "Show HN: AgentRun \u2013 open-source, Self-improving Managed Agents",
+          "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md"
         }
       ]
     },
@@ -51,49 +33,67 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Hex: Voice Dictation for Mac, Windows, and Linux",
-          "url": "https://anoma.ly/hex/"
+          "title": "Swatters are using AI voices to deceive 911 dispatchers, and it's getting worse",
+          "url": "https://text.npr.org/nx-s1-6034449"
         },
         {
           "source": "hn",
-          "title": "Show HN: Ski Voice-First Multilingual Neutral Coding Harness",
-          "url": "https://justski.it/"
+          "title": "Please Just Text Me \u2013 reply to voice message with a typing video",
+          "url": "https://pleasejusttext.me/"
         }
       ]
     },
     {
-      "topic": "Ram (buzz keyword)",
+      "topic": "Llms (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'ram' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'llms' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "AI is dramatically accelerating AI research",
-          "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai"
+          "title": "I'm making LLMs work on small and old devices",
+          "url": "https://github.com/hyperionaidev/smolmaxxing/"
         },
         {
           "source": "hn",
-          "title": "Discord is ditching Electron and its new app uses less RAM",
-          "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app"
+          "title": "Understanding Positional Embeddings in Modern LLMs",
+          "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings"
         }
       ]
     },
     {
-      "topic": "How (buzz keyword)",
+      "topic": "Rag (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'how' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'rag' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "How I Fight AI Brain Fry",
-          "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry"
+          "title": "AI usage generates a fragile codebase",
+          "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/"
         },
         {
           "source": "hn",
-          "title": "How I use AI (Oct 2026)",
-          "url": "https://ben.stolovitz.com/posts/how-use-ai-oct-2026/"
+          "title": "Faster Retrieval for Better, More Efficient RAG",
+          "url": "https://machinelearning.apple.com/research/faster-retrieval"
+        }
+      ]
+    },
+    {
+      "topic": "Code (buzz keyword)",
+      "trend_score": 95,
+      "why_now": "Keyword 'code' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "implications": [],
+      "evidence": [
+        {
+          "source": "hn",
+          "title": "All AI-generated code should be Open Source",
+          "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/"
+        },
+        {
+          "source": "hn",
+          "title": "AI usage generates a fragile codebase",
+          "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/"
         }
       ]
     }
