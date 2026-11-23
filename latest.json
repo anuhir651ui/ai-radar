@@ -1,30 +1,12 @@
 {
-  "week_start": "2026-11-10",
-  "week_end": "2026-11-16",
-  "generated_at": "2026-11-16T16:51:40+00:00",
+  "week_start": "2026-11-17",
+  "week_end": "2026-11-23",
+  "generated_at": "2026-11-23T19:04:40+00:00",
   "sources": [
     "hn",
     "github"
   ],
   "top_trends": [
-    {
-      "topic": "Show (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'show' appears frequently across Hacker News and recently updated GitHub projects this week.",
-      "implications": [],
-      "evidence": [
-        {
-          "source": "hn",
-          "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance"
-        },
-        {
-          "source": "hn",
-          "title": "Show HN: AgentRun \u2013 open-source, Self-improving Managed Agents",
-          "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md"
-        }
-      ]
-    },
     {
       "topic": "Voice (buzz keyword)",
       "trend_score": 95,
@@ -33,13 +15,31 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Swatters are using AI voices to deceive 911 dispatchers, and it's getting worse",
-          "url": "https://text.npr.org/nx-s1-6034449"
+          "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
+          "url": "https://thedataexchange.media/pete-warden-moonshine/"
         },
         {
           "source": "hn",
-          "title": "Please Just Text Me \u2013 reply to voice message with a typing video",
-          "url": "https://pleasejusttext.me/"
+          "title": "Rebuilding my local voice assistant pipeline",
+          "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline"
+        }
+      ]
+    },
+    {
+      "topic": "Show (buzz keyword)",
+      "trend_score": 95,
+      "why_now": "Keyword 'show' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "implications": [],
+      "evidence": [
+        {
+          "source": "hn",
+          "title": "Show HN: Agav \u2013 an open-source terminal agent designed to waste fewer tokens",
+          "url": "https://github.com/prapaa-ai/agav"
+        },
+        {
+          "source": "hn",
+          "title": "Show HN: ADE Index \u2013 a sourced and ranked index of 975 agentic coding tools",
+          "url": "https://adeindex.com"
         }
       ]
     },
@@ -51,49 +51,49 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "I'm making LLMs work on small and old devices",
-          "url": "https://github.com/hyperionaidev/smolmaxxing/"
+          "title": "LLMs can read and write executables byte by byte from a hex dump",
+          "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/"
         },
         {
           "source": "hn",
-          "title": "Understanding Positional Embeddings in Modern LLMs",
-          "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings"
+          "title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
+          "url": "https://arxiv.org/abs/2606.14068"
         }
       ]
     },
     {
-      "topic": "Rag (buzz keyword)",
+      "topic": "How (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'rag' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'how' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "AI usage generates a fragile codebase",
-          "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/"
+          "title": "Show HN: Agav \u2013 an open-source terminal agent designed to waste fewer tokens",
+          "url": "https://github.com/prapaa-ai/agav"
         },
         {
           "source": "hn",
-          "title": "Faster Retrieval for Better, More Efficient RAG",
-          "url": "https://machinelearning.apple.com/research/faster-retrieval"
+          "title": "Show HN: ADE Index \u2013 a sourced and ranked index of 975 agentic coding tools",
+          "url": "https://adeindex.com"
         }
       ]
     },
     {
-      "topic": "Code (buzz keyword)",
+      "topic": "Ask (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'code' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'ask' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "All AI-generated code should be Open Source",
-          "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/"
+          "title": "AI agents ask better questions than KPMG accountants in audit trial",
+          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/"
         },
         {
           "source": "hn",
-          "title": "AI usage generates a fragile codebase",
-          "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/"
+          "title": "Ask HN: Where are you on the spectrum of AI/LLM adoption?",
+          "url": "https://news.ycombinator.com/item?id=50527647"
         }
       ]
     }
