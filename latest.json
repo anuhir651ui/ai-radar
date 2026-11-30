@@ -1,30 +1,12 @@
 {
-  "week_start": "2026-11-17",
-  "week_end": "2026-11-23",
-  "generated_at": "2026-11-23T19:04:40+00:00",
+  "week_start": "2026-11-24",
+  "week_end": "2026-11-30",
+  "generated_at": "2026-11-30T20:02:47+00:00",
   "sources": [
     "hn",
     "github"
   ],
   "top_trends": [
-    {
-      "topic": "Voice (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'voice' appears frequently across Hacker News and recently updated GitHub projects this week.",
-      "implications": [],
-      "evidence": [
-        {
-          "source": "hn",
-          "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-          "url": "https://thedataexchange.media/pete-warden-moonshine/"
-        },
-        {
-          "source": "hn",
-          "title": "Rebuilding my local voice assistant pipeline",
-          "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline"
-        }
-      ]
-    },
     {
       "topic": "Show (buzz keyword)",
       "trend_score": 95,
@@ -33,13 +15,49 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: Agav \u2013 an open-source terminal agent designed to waste fewer tokens",
-          "url": "https://github.com/prapaa-ai/agav"
+          "title": "Show HN: Pippin \u2013 Message your agents from any device",
+          "url": "https://pippin.chat"
         },
         {
           "source": "hn",
-          "title": "Show HN: ADE Index \u2013 a sourced and ranked index of 975 agentic coding tools",
-          "url": "https://adeindex.com"
+          "title": "Show HN: Symphony \u2013 sandboxed coding agents you manage like tickets",
+          "url": "https://symphony.stavros.io"
+        }
+      ]
+    },
+    {
+      "topic": "Voice (buzz keyword)",
+      "trend_score": 95,
+      "why_now": "Keyword 'voice' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "implications": [],
+      "evidence": [
+        {
+          "source": "hn",
+          "title": "Show HN: FireVoice, free open-source voice studio on your own GPU",
+          "url": "https://firevoice.fabwaseem.com"
+        },
+        {
+          "source": "hn",
+          "title": "Show HN: Sophon-Realtime-4B \u2013 open full-duplex voice model for a 24 GB GPU",
+          "url": "https://github.com/adventists-ai/sophon-realtime"
+        }
+      ]
+    },
+    {
+      "topic": "Coding (buzz keyword)",
+      "trend_score": 95,
+      "why_now": "Keyword 'coding' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "implications": [],
+      "evidence": [
+        {
+          "source": "hn",
+          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "url": "https://github.com/skeeto/prospero"
+        },
+        {
+          "source": "hn",
+          "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+          "url": "https://sessiongraph.ai/"
         }
       ]
     },
@@ -51,49 +69,31 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "LLMs can read and write executables byte by byte from a hex dump",
-          "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/"
+          "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+          "url": "https://github.com/webbrain-one/webbrain"
         },
         {
           "source": "hn",
-          "title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-          "url": "https://arxiv.org/abs/2606.14068"
+          "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+          "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html"
         }
       ]
     },
     {
-      "topic": "How (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'how' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "topic": "Google (buzz keyword)",
+      "trend_score": 90,
+      "why_now": "Keyword 'google' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: Agav \u2013 an open-source terminal agent designed to waste fewer tokens",
-          "url": "https://github.com/prapaa-ai/agav"
+          "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
         },
         {
           "source": "hn",
-          "title": "Show HN: ADE Index \u2013 a sourced and ranked index of 975 agentic coding tools",
-          "url": "https://adeindex.com"
-        }
-      ]
-    },
-    {
-      "topic": "Ask (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'ask' appears frequently across Hacker News and recently updated GitHub projects this week.",
-      "implications": [],
-      "evidence": [
-        {
-          "source": "hn",
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/"
-        },
-        {
-          "source": "hn",
-          "title": "Ask HN: Where are you on the spectrum of AI/LLM adoption?",
-          "url": "https://news.ycombinator.com/item?id=50527647"
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
         }
       ]
     }
