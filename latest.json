@@ -1,30 +1,12 @@
 {
-  "week_start": "2026-12-09",
-  "week_end": "2026-12-15",
-  "generated_at": "2026-12-15T03:20:49+00:00",
+  "week_start": "2026-12-15",
+  "week_end": "2026-12-21",
+  "generated_at": "2026-12-21T16:43:30+00:00",
   "sources": [
     "hn",
     "github"
   ],
   "top_trends": [
-    {
-      "topic": "Show (buzz keyword)",
-      "trend_score": 95,
-      "why_now": "Keyword 'show' appears frequently across Hacker News and recently updated GitHub projects this week.",
-      "implications": [],
-      "evidence": [
-        {
-          "source": "hn",
-          "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I\u00b2C bus",
-          "url": "https://github.com/tuct/alpstuga-esphome"
-        },
-        {
-          "source": "hn",
-          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-          "url": "https://eraofai.org/"
-        }
-      ]
-    },
     {
       "topic": "Voice (buzz keyword)",
       "trend_score": 95,
@@ -33,13 +15,31 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Show HN: Cekura \u2013 Benchmarking emotional intelligence in voice AI",
-          "url": "https://news.ycombinator.com/item?id=50840628"
+          "title": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+          "url": "https://www.napster.com"
         },
         {
           "source": "hn",
-          "title": "\"The Witcher 4\" will receive full Ukrainian voice acting",
-          "url": "https://dev.ua/en/news/the-witcher-4-will-receive-full-ukrainian-voice-acting-the-first-time-among-aaa-games-from-a-foreign-studio-geralt-will-be-voiced-by-oleksandr-kobzar-and-lady-gaga-will-appear-in-the-game"
+          "title": "No voice model won. Loop engineering did",
+          "url": "https://sentanis.ai/blog/fnol-voice-agent-benchmarks"
+        }
+      ]
+    },
+    {
+      "topic": "Show (buzz keyword)",
+      "trend_score": 95,
+      "why_now": "Keyword 'show' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "implications": [],
+      "evidence": [
+        {
+          "source": "hn",
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "url": "https://wisdomtable.ai/"
+        },
+        {
+          "source": "hn",
+          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
         }
       ]
     },
@@ -51,49 +51,49 @@
       "evidence": [
         {
           "source": "hn",
-          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+          "title": "Way faster lossless compression with LLMs",
+          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
         },
         {
           "source": "hn",
-          "title": "US and Chinese LLMs Build on Each Other",
-          "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+          "title": "Linux in the Land of LLMs [video]",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
         }
       ]
     },
     {
-      "topic": "Coding (buzz keyword)",
+      "topic": "Research (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'coding' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'research' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "Google AI Ultra plan in eligible coding agents",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         },
         {
           "source": "hn",
-          "title": "Show HN: DevBeacon \u2013 See which AI coding agents need you, from the Mac notch",
-          "url": "https://www.mjanssen.nl/devbeacon/"
+          "title": "AI undermines decades of research on effective problem solving",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
         }
       ]
     },
     {
-      "topic": "Ask (buzz keyword)",
+      "topic": "Out (buzz keyword)",
       "trend_score": 95,
-      "why_now": "Keyword 'ask' appears frequently across Hacker News and recently updated GitHub projects this week.",
+      "why_now": "Keyword 'out' appears frequently across Hacker News and recently updated GitHub projects this week.",
       "implications": [],
       "evidence": [
         {
           "source": "hn",
-          "title": "Ask HN: How do you deal with AI anxiety?",
-          "url": "https://news.ycombinator.com/item?id=50890747"
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
         },
         {
           "source": "hn",
-          "title": "Ask HN: Technical books for learning AI?",
-          "url": "https://news.ycombinator.com/item?id=50854831"
+          "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
         }
       ]
     }
